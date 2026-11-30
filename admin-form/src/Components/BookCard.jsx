@@ -51,5 +51,5 @@ const BookCard = ({ Books, edit }) => {
       </div>
     </div>
   );
-};
+}
 export default BookCard
